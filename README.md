@@ -1,7 +1,6 @@
-# policysimplify
 # PolicySimplify
 
-Turning dense Indian government press releases into plain, student-friendly explanations with a small fine-tuned model.
+Turning dense Indian government press releases into a simple easy to understand language, student-friendly explanations with a small fine-tuned model.
 
 ## Links
 - Dataset (Hugging Face): https://huggingface.co/datasets/Fuhar/policysimplify-dataset
@@ -9,7 +8,7 @@ Turning dense Indian government press releases into plain, student-friendly expl
 - Model (Hugging Face): https://huggingface.co/Fuhar/policysimplify-qwen-1.5b
 
 ## Problem
-Government announcements are written in formal language that many students and citizens may find hard to follow.
+Government announcements are written in formal language that students and citizens may find hard to follow.
 
 ## What I built
 1. **Dataset:** collected and cleaned about 450 English PIB press releases, then generated simplified versions with Gemini using one fixed prompt, filtered by format and spot-checked.
@@ -22,13 +21,13 @@ Original: a PIB release about National Mathematics Day at NIT Raipur.
 - Fine-tuned model: a three-part explanation (In simple words, Who benefits and how, Example) that keeps the institute, date, speakers and activities.
 
 ## Repository contents
-- `notebooks/data_prep.ipynb`: collecting, cleaning and generating the dataset
-- `notebooks/train.ipynb`: fine-tuning and comparison
+- `notebooks/dataPrep.ipynb`: collecting, cleaning and generating the dataset
+- `notebooks/policysimplify_train.ipynb`: fine-tuning and comparison
 - `results/comparison.json`: base vs fine-tuned outputs
 
 ## Reproduce
-1. Run `notebooks/data_prep.ipynb` (needs a free Gemini API key).
-2. Run `notebooks/train.ipynb` on a T4 GPU.
+1. Run `notebooks/dataPrep.ipynb` (needs a free Gemini API key).
+2. Run `policysimplify_train.ipynb` on a T4 GPU.
 
 ## Limitations
 Small model, LLM-written training answers, possible factual slips (for example, a wrong birthday-anniversary number). Always check the original release.
