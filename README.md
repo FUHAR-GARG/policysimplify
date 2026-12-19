@@ -4,7 +4,7 @@ Turning dense Indian government press releases into a simple easy to understand 
 
 ## Links
 - Dataset (Hugging Face): https://huggingface.co/datasets/Fuhar/policysimplify-dataset
-- Dataset (Kaggle): https://www.kaggle.com/datasets/irfuhar/policysimplify-pib-press-releases
+- Dataset (Kaggle): https://www.kaggle.com/datasets/irfuhar/policysimplify-pib-press-releases/data
 - Model (Hugging Face): https://huggingface.co/Fuhar/policysimplify-qwen-1.5b
 
 ## Problem
