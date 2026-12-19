@@ -9,11 +9,11 @@ Turning dense Indian government press releases into plain, student-friendly expl
 - Model (Hugging Face): https://huggingface.co/Fuhar/policysimplify-qwen-1.5b
 
 ## Problem
-Government announcements are written in formal language that many students and citizens find hard to follow.
+Government announcements are written in formal language that many students and citizens may find hard to follow.
 
 ## What I built
 1. **Dataset:** collected and cleaned about 450 English PIB press releases, then generated simplified versions with Gemini using one fixed prompt, filtered by format and spot-checked.
-2. **Model:** fine-tuned Qwen2.5-1.5B-Instruct with QLoRA on a free Colab T4 GPU (about 12 minutes of training).
+2. **Model:** fine-tuned Qwen2.5-1.5B-Instruct with QLoRA on a free Colab T4 GPU.
 3. **Evaluation:** compared the base model and the fine-tuned model on 10 held-out releases (`results/comparison.json`). Answers that follow the three-part format: base model 0/10, fine-tuned 10/10.
 
 ## Example
